@@ -54,6 +54,17 @@ export const HeroSection: React.FC = () => {
     if (e) e.stopPropagation();
     if (!videoRef.current) return;
 
+    if (videoRef.current.ended) {
+      videoRef.current.currentTime = 0;
+      videoRef.current.muted = false;
+      videoRef.current.play().then(() => {
+        setIsMuted(false);
+      }).catch((err) => {
+        console.warn('Audio play request blocked:', err);
+      });
+      return;
+    }
+
     if (videoRef.current.muted) {
       videoRef.current.muted = false;
       videoRef.current.play().then(() => {
@@ -83,7 +94,7 @@ export const HeroSection: React.FC = () => {
     }
 
     const handleFirstUserGesture = () => {
-      if (videoRef.current && videoRef.current.muted) {
+      if (videoRef.current && videoRef.current.muted && !videoRef.current.ended) {
         videoRef.current.muted = false;
         videoRef.current.play().then(() => {
           setIsMuted(false);
@@ -120,8 +131,8 @@ export const HeroSection: React.FC = () => {
           ref={videoRef}
           autoPlay
           muted={isMuted}
-          loop
           playsInline
+          onEnded={() => setIsMuted(true)}
           className="h-screen w-auto max-w-none object-contain origin-right scale-95 md:scale-[0.98] lg:scale-100"
         >
           <source src="/videos/hero.mp4" type="video/mp4" />
