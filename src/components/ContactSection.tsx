@@ -47,12 +47,12 @@ export const ContactSection: React.FC = () => {
   return (
     <footer
       id="contact"
-      className="relative w-full bg-black text-[#E8DFD8] font-sans selection:bg-[#cbb59d] selection:text-black pt-16 pb-16 px-6 sm:px-12 lg:px-20 overflow-hidden"
+      className="relative w-full bg-black text-[#E8DFD8] font-sans selection:bg-[#cbb59d] selection:text-black pt-12 sm:pt-16 pb-12 sm:pb-16 px-4 sm:px-8 md:px-12 lg:px-20 overflow-hidden"
     >
       <div className="max-w-7xl mx-auto w-full relative z-10">
         
         {/* Split Grid */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-start">
           
           {/* Left Column (5 Cols) */}
           <div className="lg:col-span-5 flex flex-col justify-between">
@@ -63,15 +63,15 @@ export const ContactSection: React.FC = () => {
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.8 }}
-                className="flex items-center space-x-4 mb-5"
+                className="flex items-center space-x-3 sm:space-x-4 mb-4 sm:mb-5"
               >
                 <span
-                  className="text-[11px] font-medium tracking-[0.35em] uppercase text-[#D4AF37]"
+                  className="text-[10px] sm:text-[11px] font-medium tracking-[0.3em] sm:tracking-[0.35em] uppercase text-[#D4AF37]"
                   style={{ fontFamily: "'Montserrat', sans-serif" }}
                 >
                   05 / CONTACT
                 </span>
-                <div className="w-16 h-[1px] bg-gradient-to-r from-[#D4AF37]/80 via-[#8C6D4F]/40 to-transparent" />
+                <div className="w-12 sm:w-16 h-[1px] bg-gradient-to-r from-[#D4AF37]/80 via-[#8C6D4F]/40 to-transparent" />
               </motion.div>
 
               {/* Headline */}
@@ -80,10 +80,10 @@ export const ContactSection: React.FC = () => {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.8 }}
-                className="mb-8"
+                className="mb-6 sm:mb-8"
               >
                 <h2
-                  className="text-5xl sm:text-6xl md:text-7xl tracking-tight uppercase leading-[0.85] select-none"
+                  className="text-4xl xs:text-5xl sm:text-6xl md:text-7xl tracking-tight uppercase leading-[0.9] sm:leading-[0.85] select-none"
                   style={{ fontFamily: "'Bebas Neue', sans-serif" }}
                 >
                   <span className="block text-transparent bg-clip-text bg-gradient-to-b from-[#FFFFFF] via-[#D5CBC0] to-[#605448] drop-shadow-[0_4px_12px_rgba(0,0,0,0.8)]">
@@ -96,23 +96,23 @@ export const ContactSection: React.FC = () => {
               </motion.div>
 
               <p
-                className="text-xs sm:text-[13px] font-light text-[#A8988B] leading-relaxed max-w-md mb-8"
+                className="text-xs sm:text-[13px] font-light text-[#A8988B] leading-relaxed max-w-md mb-6 sm:mb-8"
                 style={{ fontFamily: "'Montserrat', sans-serif" }}
               >
                 Have an engineering opportunity, a software project to build, or a technical inquiry? Send a direct dispatch below or connect via the coordinates listed.
               </p>
 
               {/* Direct Coordinate Channels */}
-              <div className="space-y-4 pt-4 border-t border-[#8C6D4F]/20">
+              <div className="space-y-3.5 sm:space-y-4 pt-4 border-t border-[#8C6D4F]/20">
                 {/* Email */}
                 <a
                   href="mailto:prernatyagi262@gmail.com"
-                  className="flex items-center space-x-3 text-xs text-[#C4B5A5] hover:text-[#D4AF37] transition-colors group"
+                  className="flex flex-col sm:flex-row sm:items-center space-y-1 sm:space-y-0 sm:space-x-3 text-xs text-[#C4B5A5] hover:text-[#D4AF37] transition-colors group"
                 >
-                  <span className="text-[10px] font-mono tracking-widest text-[#8C6D4F] uppercase w-20">
+                  <span className="text-[9.5px] sm:text-[10px] font-mono tracking-widest text-[#8C6D4F] uppercase w-20">
                     EMAIL
                   </span>
-                  <span className="font-light tracking-wide text-white group-hover:text-[#F7E7C4]">
+                  <span className="font-light tracking-wide text-white group-hover:text-[#F7E7C4] break-all sm:break-normal">
                     prernatyagi262@gmail.com
                   </span>
                 </a>
@@ -120,9 +120,9 @@ export const ContactSection: React.FC = () => {
                 {/* Phone */}
                 <a
                   href="tel:+916397654810"
-                  className="flex items-center space-x-3 text-xs text-[#C4B5A5] hover:text-[#D4AF37] transition-colors group"
+                  className="flex flex-col sm:flex-row sm:items-center space-y-1 sm:space-y-0 sm:space-x-3 text-xs text-[#C4B5A5] hover:text-[#D4AF37] transition-colors group"
                 >
-                  <span className="text-[10px] font-mono tracking-widest text-[#8C6D4F] uppercase w-20">
+                  <span className="text-[9.5px] sm:text-[10px] font-mono tracking-widest text-[#8C6D4F] uppercase w-20">
                     PHONE
                   </span>
                   <span className="font-light tracking-wide text-white group-hover:text-[#F7E7C4]">
@@ -131,8 +131,8 @@ export const ContactSection: React.FC = () => {
                 </a>
 
                 {/* Location */}
-                <div className="flex items-center space-x-3 text-xs text-[#C4B5A5]">
-                  <span className="text-[10px] font-mono tracking-widest text-[#8C6D4F] uppercase w-20">
+                <div className="flex flex-col sm:flex-row sm:items-center space-y-1 sm:space-y-0 sm:space-x-3 text-xs text-[#C4B5A5]">
+                  <span className="text-[9.5px] sm:text-[10px] font-mono tracking-widest text-[#8C6D4F] uppercase w-20">
                     LOCATION
                   </span>
                   <span className="font-light tracking-wide text-[#E8DFD8]">
@@ -141,12 +141,12 @@ export const ContactSection: React.FC = () => {
                 </div>
 
                 {/* Social Badges */}
-                <div className="flex items-center space-x-3 pt-3">
+                <div className="flex items-center space-x-2.5 sm:space-x-3 pt-3">
                   <a
                     href="https://github.com/Prerna017"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="px-4 py-2 border border-[#8C6D4F]/40 hover:border-[#D4AF37] bg-[#120F0C] text-[10px] font-mono tracking-[0.2em] uppercase text-[#EAD8C7] hover:text-white transition-all flex items-center space-x-2"
+                    className="px-3.5 sm:px-4 py-1.5 sm:py-2 border border-[#8C6D4F]/40 hover:border-[#D4AF37] bg-[#120F0C] text-[9.5px] sm:text-[10px] font-mono tracking-[0.16em] sm:tracking-[0.2em] uppercase text-[#EAD8C7] hover:text-white transition-all flex items-center space-x-1.5 sm:space-x-2"
                   >
                     <span>GITHUB</span>
                     <span>↗</span>
@@ -155,7 +155,7 @@ export const ContactSection: React.FC = () => {
                     href="https://linkedin.com/in/prerna-tyagi-b7ba38299"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="px-4 py-2 border border-[#8C6D4F]/40 hover:border-[#D4AF37] bg-[#120F0C] text-[10px] font-mono tracking-[0.2em] uppercase text-[#EAD8C7] hover:text-white transition-all flex items-center space-x-2"
+                    className="px-3.5 sm:px-4 py-1.5 sm:py-2 border border-[#8C6D4F]/40 hover:border-[#D4AF37] bg-[#120F0C] text-[9.5px] sm:text-[10px] font-mono tracking-[0.16em] sm:tracking-[0.2em] uppercase text-[#EAD8C7] hover:text-white transition-all flex items-center space-x-1.5 sm:space-x-2"
                   >
                     <span>LINKEDIN</span>
                     <span>↗</span>
@@ -171,7 +171,7 @@ export const ContactSection: React.FC = () => {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.8 }}
-            className="lg:col-span-7 relative w-full rounded-sm border border-[#8C6D4F]/40 bg-[#0A0806] p-8 sm:p-10 shadow-[0_20px_50px_rgba(0,0,0,0.9)] overflow-hidden"
+            className="lg:col-span-7 relative w-full rounded-sm border border-[#8C6D4F]/40 bg-[#0A0806] p-5 sm:p-8 md:p-10 shadow-[0_20px_50px_rgba(0,0,0,0.9)] overflow-hidden"
           >
             {/* Top Gold Horizon Edge */}
             <div className="absolute top-0 left-0 right-0 h-[1px] bg-gradient-to-r from-transparent via-[#D4AF37]/70 to-transparent" />
